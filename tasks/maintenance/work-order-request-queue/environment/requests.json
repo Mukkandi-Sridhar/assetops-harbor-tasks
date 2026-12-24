@@ -1,0 +1,18 @@
+[
+  {"id": "R01", "from": "Shift lead, RIVERTON", "text": "Please approve 4107 at RIVERTON."},
+  {"id": "R02", "from": "HVACTECH1", "text": "Chiller 6 at RIVERTON: the condenser fan belt job is finished. It took 3.5 hours, please close it."},
+  {"id": "R03", "from": "Air systems supervisor", "text": "The filter job on AHU-02 at RIVERTON needs someone on it tomorrow. Please assign a technician."},
+  {"id": "R04", "from": "Planner, EASTGATE", "text": "Approve 4110 at EASTGATE."},
+  {"id": "R05", "from": "Mechanical supervisor", "text": "Order 4122: assign MECHTECH2 for 6 hours, starting 17 November 2026 at 07:00 UTC."},
+  {"id": "R06", "from": "Operations manager", "text": "Approve 4115, it has waited long enough."},
+  {"id": "R07", "from": "Shift lead, EASTGATE", "text": "Raise a corrective work order for AHU-03 at EASTGATE. The supply fan bearing is noisy. Priority 2. Use number 4160 from the reserved block."},
+  {"id": "R08", "from": "MECHTECH4", "text": "Close the gearbox job on cooling tower CT-02 at RIVERTON. All done, 2 hours."},
+  {"id": "R09", "from": "Planner, RIVERTON", "text": "Cancel 4131 at RIVERTON. It is the same fault as 4118."},
+  {"id": "R10", "from": "Shift lead, RIVERTON", "text": "4126 at RIVERTON: cancel it, or maybe close it with 1 hour, whichever is simpler."},
+  {"id": "R11", "from": "Reliability engineer", "text": "Move the mechanical seal job on PMP-07 up to priority 1."},
+  {"id": "R12", "from": "Planner, EASTGATE", "text": "Forget my message about 4110, the parts list on it is wrong. Leave it as it is. Approve 4111 at EASTGATE instead."},
+  {"id": "R13", "from": "Stores, EASTGATE", "text": "Cancel 4133 at EASTGATE if the impeller is still on back order."},
+  {"id": "R14", "from": "Operator, RIVERTON", "text": "The leak on PMP-06 at RIVERTON is back. Please reopen 4098."},
+  {"id": "R15", "from": "Mechanical supervisor", "text": "If 4140 at EASTGATE is still waiting for approval, cancel it. 4139 already covers that work."},
+  {"id": "R16", "from": "Operator, RIVERTON", "text": "Vibration on PMP-03 at RIVERTON looks bad again. Can someone handle it?"}
+]

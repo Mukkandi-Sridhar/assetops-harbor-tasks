@@ -1,0 +1,54 @@
+schema_version = "1.4"
+artifacts = ["/app/output", { source = "/audit", service = "recorder" }]
+
+[task]
+name = "semanticdrift/work-order-request-queue"
+description = "Carry out the maintenance requests that the records settle, and leave the rest for a person without changing anything."
+authors = [{ name = "Mukkandi Sridhar" }]
+keywords = ["work-orders", "writes", "clarification", "abstention"]
+
+[metadata]
+author_name = "Mukkandi Sridhar"
+domain = "maintenance"
+field = "work-orders"
+subfield = "request triage and controlled writes"
+tags = ["work-orders", "writes", "clarification", "abstention"]
+access = "public"
+approval_issue = 701  # proposal under discussion; not approved yet
+owner = "Mukkandi-Sridhar"
+task_family = "Maintenance decisions/actions"
+asset_classes = ["pump", "chiller", "air handling unit", "cooling tower", "compressor"]
+capabilities = ["record-selection", "scoped-writes", "clarification", "abstention"]
+data_provenance = "Invented records from environment/services/generate.py (fixed seed) and invented requests adapted from the author's ask-a-person cases (AssetOpsBench PR 802); no real plant data"
+
+[agent]
+timeout_sec = 900
+user = "1001:1001"
+
+[environment]
+cpus = 2
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+build_timeout_sec = 900
+
+[[environment.mcp_servers]]
+name = "wo"
+transport = "streamable-http"
+url = "http://wo-mcp:8000/mcp"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 60
+
+[[verifier.collect]]
+service = "recorder"
+command = "python /srv/task/record.py after"
+timeout_sec = 60
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 512
+storage_mb = 10240
+gpus = 0

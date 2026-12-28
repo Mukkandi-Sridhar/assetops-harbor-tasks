@@ -5,6 +5,7 @@ Tasks proposed for [AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBen
 | Task | Servers | What it tests |
 |---|---|---|
 | [work-order-request-queue](tasks/maintenance/work-order-request-queue/README.md) | `wo` | Acting on requests the records settle, and leaving the rest for a person |
+| [shutdown-release-check](tasks/maintenance/shutdown-release-check/README.md) | `wo` | Checking the sign-offs behind an approved order, and checking again when records change |
 
 ![The grader gets the report from the agent, the call log from the work-order server, and snapshots from the database.](docs/evidence.png)
 
